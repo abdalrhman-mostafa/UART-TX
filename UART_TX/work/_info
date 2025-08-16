@@ -1,0 +1,105 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dG:/ALU 16-BIT
+vUART_TX
+Z0 !s110 1750867310
+!i10b 1
+!s100 VokAdIX:I>ChNJ6ik>@E;2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I?lJ_6R<`[@;Q8o7UdRYa02
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dG:/UART_TX
+w1750867275
+Z4 8G:/UART_TX/UART_TX.v
+Z5 FG:/UART_TX/UART_TX.v
+!i122 58
+L0 1 108
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1750867309.000000
+Z7 !s107 G:/UART_TX/UART_TX.v|
+Z8 !s90 -reportprogress|300|-work|work|-stats=none|G:/UART_TX/UART_TX.v|
+!i113 1
+Z9 o-work work
+Z10 tCvgOpt 0
+n@u@a@r@t_@t@x
+vuart_tx
+Z11 !s110 1750863256
+!i10b 1
+!s100 UiVJOGXB3f9M2bAYQJSL11
+R1
+I1kAbOV4lVRIMH<PcJni6`3
+R2
+R3
+w1750863228
+R4
+R5
+!i122 16
+L0 1 83
+R6
+r1
+!s85 0
+31
+Z12 !s108 1750863256.000000
+R7
+R8
+!i113 1
+R9
+R10
+vuart_tx_tb
+R11
+!i10b 1
+!s100 e=gl?[@8j@b[eMP48<oH30
+R1
+Io=:`iY>9IXD;F^RTf5U503
+R2
+R3
+w1750863244
+Z13 8G:/UART_TX/UART_TX_TB.v
+Z14 FG:/UART_TX/UART_TX_TB.v
+!i122 17
+L0 3 93
+R6
+r1
+!s85 0
+31
+R12
+!s107 G:/UART_TX/UART_TX_TB.v|
+Z15 !s90 -reportprogress|300|-work|work|-stats=none|G:/UART_TX/UART_TX_TB.v|
+!i113 1
+R9
+R10
+vUART_TX_TB
+R0
+!i10b 1
+!s100 WJ7ngYRU53l84PNAgi[M13
+R1
+I5;YKbJB;_F_EFd`ZNoAbX1
+R2
+R3
+w1750867307
+R13
+R14
+!i122 59
+L0 3 75
+R6
+r1
+!s85 0
+31
+!s108 1750867310.000000
+Z16 !s107 G:/UART_TX/UART_TX_TB.v|
+R15
+!i113 1
+R9
+R10
+n@u@a@r@t_@t@x_@t@b

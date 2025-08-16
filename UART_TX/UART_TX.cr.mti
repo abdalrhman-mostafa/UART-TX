@@ -1,0 +1,8 @@
+G:/UART_TX/UART_TX_TB.v {1 {vlog -work work -stats=none G:/UART_TX/UART_TX_TB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module UART_TX_TB
+
+Top level modules:
+	UART_TX_TB
+
+} {} {}}

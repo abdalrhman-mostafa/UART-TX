@@ -1,0 +1,142 @@
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:30:48 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 505 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# End time: 18:32:43 on Jun 25,2025, Elapsed time: 0:01:55
+# Errors: 0, Warnings: 2
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:32:49 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 1690 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# End time: 18:35:10 on Jun 25,2025, Elapsed time: 0:02:21
+# Errors: 0, Warnings: 2
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:36:50 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 790 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+# End time: 18:39:29 on Jun 25,2025, Elapsed time: 0:02:39
+# Errors: 0, Warnings: 3
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:39:35 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 790 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+# End time: 18:43:14 on Jun 25,2025, Elapsed time: 0:03:39
+# Errors: 0, Warnings: 2
+# Load canceled
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:43:38 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 790 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+# End time: 18:47:12 on Jun 25,2025, Elapsed time: 0:03:34
+# Errors: 0, Warnings: 3
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:47:17 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 790 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+# End time: 18:51:34 on Jun 25,2025, Elapsed time: 0:04:17
+# Errors: 0, Warnings: 2
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 18:51:39 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 790 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+quit -sim
+# End time: 19:01:20 on Jun 25,2025, Elapsed time: 0:09:41
+# Errors: 0, Warnings: 1
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v failed with 3 errors.
+# 2 compiles, 1 failed with 3 errors.
+# Compile of UART_TX.v was successful.
+# Compile of UART_TX_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.UART_TX_TB
+# vsim -gui work.UART_TX_TB 
+# Start time: 19:01:55 on Jun 25,2025
+# Loading work.UART_TX_TB
+# Loading work.UART_TX
+add wave -position end sim:/UART_TX_TB/*
+run -all
+# ** Note: $finish    : G:/UART_TX/UART_TX_TB.v(74)
+#    Time: 790 ns  Iteration: 0  Instance: /UART_TX_TB
+# 1
+# Break in Module UART_TX_TB at G:/UART_TX/UART_TX_TB.v line 74
+# End time: 19:40:48 on Jun 25,2025, Elapsed time: 0:38:53
+# Errors: 0, Warnings: 3
